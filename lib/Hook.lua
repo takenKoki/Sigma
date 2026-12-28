@@ -26,7 +26,10 @@ local Communication
 local ExeENV = getfenv(1)
 
 local function GetHook()
-	return (oth and oth.hook) or hookfunction
+	-- Prefer the executor's standard hookfunction API.
+	-- Some executors expose oth.hook with a different callback contract,
+	-- which can produce: expected Lua closure.
+	return hookfunction or (oth and oth.hook)
 end
 
 function Hook:Init(Data)
