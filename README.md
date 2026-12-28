@@ -9,7 +9,7 @@ A complete Remote Spy with an incredible parser that captures Client receives an
 ## Loadstring
 ```lua
 --// Sigma Spy @depso > active fork by @keneikung
-loadstring(game:HttpGet("https://raw.githubusercontent.com/KeneiUmaru/SigmaSpy/refs/heads/main/Main.lua"), "Sigma Spy")()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/takenKOKI/Sigma/refs/heads/main/Main.lua"), "Sigma Spy")()
 ```
 
 ## Features ⚡
